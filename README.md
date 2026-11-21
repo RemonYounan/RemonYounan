@@ -1,21 +1,39 @@
 # Remon Younan
 
-**Senior Full-Stack Mobile Engineer | Flutter & Python**
+**Senior Flutter Engineer**
 
-Senior Full-Stack Mobile Engineer with 4+ years of experience turning ideas into production apps in the App Store and Google Play. I build products across the complete stack: cross-platform mobile apps in Flutter, cloud backends in Python, and automated CI/CD pipelines. Flagship apps scaled past **100k+ downloads at a 4.6 average rating**.
+Senior Flutter Engineer with 4+ years of experience turning ideas into production apps in the App Store and Google Play. I build products across the complete stack: cross-platform mobile apps in Flutter, cloud backends in Python, and automated CI/CD pipelines. Flagship apps scaled past **100k+ downloads at a 4.6 average rating**.
 
-[Portfolio](https://remonyounan.github.io/) • [LinkedIn](https://www.linkedin.com/in/remon-younan/) • [Email](mailto:remon.younan.dev@gmail.com)
+[Portfolio](https://remonyounan.github.io/) • [LinkedIn](https://www.linkedin.com/in/remon-younan/) • [Upwork](https://www.upwork.com/freelancers/~016977bf8a4fb5b918) • [Email](mailto:remon.younan.dev@gmail.com)
 
 ---
 
 ## About Me
 
 - **Track Record:** 4+ years shipping production mobile systems and scalable backend APIs.
-- **Top-Rated Freelancer:** Upwork Top-Rated with 100% job success across startups and global clients.
 - **Store Deployments:** Shipped 12 mobile applications to the App Store and Google Play.
 - **High-Impact Scale:** Flagship app (Aklne) reached 100k+ downloads and a 4.6 average rating.
 - **AI-Assisted Architecture:** Orchestrate AI coding agents (Claude Code, Antigravity) under strict Clean Architecture patterns, reviewing every line before release.
-- **Current Role:** Senior Mobile Engineer at farapi, building full-stack platforms from the ground up.
+
+## Work Experience
+
+### Senior Mobile Engineer at farapi
+
+Jun 2026 to present
+
+Build in-app payment flows in Flutter and contribute to the web admin dashboard and backend APIs that support the app. Ship iOS and Android updates through CI/CD. Run automated tests before release and use Crashlytics to trace production failures.
+
+### Mobile Engineer at MB Group Corporation
+
+Jun 2024 to Feb 2026
+
+Led Flutter development for [Aklne](https://play.google.com/store/apps/details?id=com.aklne.app), a food discovery app with 100K+ Google Play downloads. Built video caching and deep links from dishes in the reels feed to restaurant profiles.
+
+### Mobile Application Engineer, independent consultant through Upwork
+
+Jun 2022 to May 2026
+
+Earned **Upwork Top Rated** status in 2024. Built and shipped Flutter apps for regional and international clients, including FollowOn Sports. Paired Flutter apps with Python backends and cloud datastores, and used Fastlane and GitHub Actions to automate builds and test distribution for the INSRC 2024 conference app.
 
 ---
 
