@@ -1,8 +1,8 @@
 # Remon Younan
 
-**Mobile Engineer (Flutter) | Native Platform Bridges (Swift / Kotlin) | Full-Stack (Next.js, Django)**
+**Mobile Engineer | Flutter · Swift · Kotlin | React/Next.js · Django**
 
-Mobile Engineer with 4+ years building production Flutter apps, native Swift/Kotlin platform bridges, React/Next.js web platforms, and Django backend APIs. Led Flutter engineering at MB Group Corporation for **Aklne** (**100K+ downloads, 4.6 rating** on Google Play and the App Store). Shipped consumer, healthcare, automotive e-commerce, and real-time voice apps across Egypt, Saudi Arabia, UAE, and Europe.
+Mobile engineer with 4+ years building iOS and Android apps in Flutter, plus native Swift and Kotlin code for calling, ads and platform integrations. Led Flutter development of **Aklne** to **100K+ downloads and a 4.6 rating** on Google Play and the App Store. Experienced in real-time voice, payments, React/Next.js web and Django APIs, with apps delivered for clients in Egypt, Saudi Arabia, the UAE and Austria.
 
 [Portfolio](https://remonyounan.github.io/) • [LinkedIn](https://www.linkedin.com/in/remon-younan/) • [Upwork](https://www.upwork.com/freelancers/~016977bf8a4fb5b918) • [Email](mailto:remon.younan.dev@gmail.com)
 
@@ -14,39 +14,41 @@ Mobile Engineer with 4+ years building production Flutter apps, native Swift/Kot
 
 ### Senior Mobile Engineer | [farapi](https://farapi.ai/)
 *Jun 2026 – Present*
-- Built and shipped **rqwire**, a live Austrian staffing marketplace, across the Flutter mobile app, React/Next.js web platform, admin dashboard, and Django REST backend APIs.
-- Implemented Stripe 3DS pay-to-chat and saved-card flows plus Google Play and Apple StoreKit IAP subscription lifecycles (upgrades, restores, server-side receipt verification).
-- Authored Codemagic and GitHub Actions CI/CD release pipelines, unit/widget and Patrol E2E test suites, and Sentry/Crashlytics observability with iOS dSYM uploads.
+- Delivered **rqwire**, a live Austrian staffing marketplace, across Flutter mobile, React/Next.js web, the admin dashboard and Django REST APIs.
+- Built Stripe 3DS payments and saved cards for pay-to-chat, and contributed to Google Play and App Store subscription billing with server-side receipt validation.
+- Established Codemagic and GitHub Actions release pipelines to both stores, with unit, widget and Patrol E2E tests and Crashlytics/Sentry crash monitoring.
 
 ### Mobile Engineer | MB Group Corporation
-*Jun 2024 – Feb 2026*
-- Led Flutter engineering for [Aklne](https://play.google.com/store/apps/details?id=com.aklne.app) (**100K+ downloads, 4.6 rating** on Google Play and the App Store), including Apple/Google Sign-In, FCM push notifications, and Shorebird OTA releases.
-- Engineered a bounded 3-controller video preload pool, disk caching, and Hive local caching with connection recovery for the short-form reels feed.
-- Authored native Kotlin and Swift AdMob reel ad factories and built dish-to-restaurant deep links directly to restaurant profiles and maps.
+*Jun 2024 – Feb 2026 (Part-time)*
+- Led Flutter development of [Aklne](https://play.google.com/store/apps/details?id=com.aklne.app), a recipe and restaurant discovery app, scaling it to **100K+ downloads and a 4.6 rating** on Google Play and the App Store.
+- Optimized the reels feed with a bounded 3-player preload pool, disk caching and Hive local caching that recovers on reconnect.
+- Wrote native Kotlin and Swift ad views for the reels, plus deep links from in-video dishes to restaurant pages.
+- Integrated Apple/Google Sign-In, FCM push and Shorebird OTA updates, so fixes reach users without a store review.
 
 ### Freelance Mobile Engineer | [Upwork (Top Rated)](https://www.upwork.com/freelancers/~016977bf8a4fb5b918)
-*Jun 2022 – May 2026 (alongside university studies through 2025)*
-- Earned **Upwork Top Rated** status in 2024; delivered end-to-end Flutter apps for regional and international clients, including Seen, Sehatak (client & vendor apps), AC Zurex, Launderland, INSRC 2024, and FollowOn Sports.
-- Paired Flutter apps with Python (Django/FastAPI), Firebase, and Supabase backends; automated builds and store releases using GitHub Actions, Codemagic, and Fastlane.
+*Jun 2022 – May 2026*
+- Achieved **Upwork Top Rated** status (2024) delivering Flutter apps for regional and international clients, including Seen, Sehatak, AC Zurex, Launderland, INSRC 2024 and FollowOn Sports.
+- Owned delivery end to end, from architecture to App Store and Google Play release, integrating Django, FastAPI, Firebase and Supabase backends.
+- Automated builds and store releases with GitHub Actions, Codemagic and Fastlane.
 
 ---
 
 ## Highlighted Production Apps
 
 ### 1. [Aklne](https://play.google.com/store/apps/details?id=com.aklne.app)
-*Smart food discovery and recipe reels app (100K+ downloads, 4.6 rating).*
+*Smart food app for recipes and restaurant discovery (100K+ downloads, 4.6 rating).*
 - Engineered bounded 3-controller video preloading, disk caching, Hive local caching with connection recovery, and Shorebird OTA updates.
-- Authored native Kotlin and Swift AdMob reel ad factories, Apple/Google Sign-In, FCM push, and dish-to-restaurant deep links.
+- Wrote native Kotlin and Swift ad views for the reels, plus Apple/Google Sign-In, FCM push, and dish-to-restaurant deep links.
 - **Available on:** [App Store](https://apps.apple.com/us/app/id6612032423) • [Google Play](https://play.google.com/store/apps/details?id=com.aklne.app) • [aklne.com](https://aklne.com/)
 
 ### 2. [rqwire](https://farapi.ai/)
 *Austrian staffing marketplace across iOS, Android, web, and admin dashboard.*
-- Built multi-role workflows (Company / Agency / Talent) across Flutter mobile, Next.js web, and Django REST APIs.
-- Implemented Stripe 3DS pay-to-chat, saved cards, invoices, Patrol E2E + unit/widget tests, Sentry/Crashlytics observability, and Codemagic/GitHub Actions store release pipelines.
+- Delivered multi-role workflows (Company / Agency / Talent) across Flutter mobile, Next.js web, and Django REST APIs.
+- Worked on Stripe 3DS pay-to-chat, saved cards and invoices, plus Patrol E2E and unit/widget tests, Sentry/Crashlytics observability, and Codemagic/GitHub Actions store release pipelines.
 
 ### 3. [Seen: A Safe Space to Talk](https://apps.apple.com/eg/app/seen-a-safe-space-to-talk/id6752343513)
 *Anonymous, Arabic-first voice peer support app with native locked-screen VoIP.*
-- Authored custom Flutter `MethodChannel` bridges in Swift (`CallKit CXProvider` + native Agora RTC engine) and Kotlin (foreground service & native resource cleanup) so VoIP calls answer on a locked phone and hand off seamlessly to Flutter.
+- Engineered native call handling through custom platform channels in Swift (`CallKit`, native Agora RTC engine) and Kotlin (foreground service), so calls ring on a locked screen and hand off to Flutter on answer.
 - Built dialect-based listener matching, WebSocket call state recovery, and token refresh interceptors.
 - **Available on:** [App Store](https://apps.apple.com/eg/app/seen-a-safe-space-to-talk/id6752343513) • [Google Play](https://play.google.com/store/apps/details?id=com.werseen.app)
 
@@ -71,7 +73,7 @@ Mobile Engineer with 4+ years building production Flutter apps, native Swift/Kot
 
 | Category | Technologies |
 | :--- | :--- |
-| **Mobile & Native Bridges** | Flutter, Dart, BLoC / Cubit, HydratedBloc, Riverpod, Provider, Clean Architecture, Platform Channels (Swift / Kotlin), Arabic RTL |
+| **Mobile & Native** | Flutter, Dart, Swift, Kotlin, Platform Channels, CallKit, Foreground Services, BLoC / Cubit, HydratedBloc, Riverpod, Provider, Clean Architecture, Arabic RTL |
 | **Web & Backend** | React / Next.js, TypeScript, Python (Django, FastAPI), REST APIs, WebSockets, PostgreSQL, Firebase, Supabase |
 | **Storage, Audio & Payments** | Local Caching & Offline Recovery (Hive, SQLite), Agora RTC (VoIP), CallKit, In-App Purchases (StoreKit / Google Play), Stripe, Paymob, Telr |
 | **Testing & Observability** | Unit & Widget Testing, Patrol E2E Integration Testing, Flutter DevTools, Crashlytics, Sentry |
@@ -89,7 +91,7 @@ Faculty of Engineering at Shoubra, Benha University | 2025 | Grade: Very Good
 
 ## Open to Opportunities
 
-Open to full-time Mobile / Full-Stack engineering roles (Cairo, Gulf & EMEA Remote) and select freelance builds.
+Open to full-time mobile engineering roles (Cairo, Gulf & EMEA Remote) and select freelance builds.
 
 - **Portfolio:** [remonyounan.github.io](https://remonyounan.github.io/)
 - **LinkedIn:** [linkedin.com/in/remon-younan](https://www.linkedin.com/in/remon-younan/)
